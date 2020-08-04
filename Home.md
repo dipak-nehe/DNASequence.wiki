@@ -1,9 +1,5 @@
 Welcome to the DNASequence wiki!
 
-
-1.
-2.
-3.
 DNA to AA Convertor
 Assignment - DNA translation
 In life science Amino Acids are decoded from DNA/RNA where every DNA triplet (3 letters) represents one Amino Acid letter.
